@@ -28,6 +28,13 @@ možete slobodno izbaciti, premjestiti ili udvostručiti — ostale sekcije i
 JavaScript nastavljaju raditi bez izmjena, jer svaka JS funkcija prvo
 provjeri postoji li element prije nego ga koristi.
 
+### Engleska verzija
+
+`en.html` je isti demo na engleskom (`/en.html` na Vercelu). Slike i
+`css/style.css` dijeli s hrvatskom verzijom, a tekstove čita iz
+`js/podaci.en.js` (sadržaj), `js/main.en.js` (gumbi i obrazac) i `css/en.css`.
+Kad mijenjate jelovnik ili kontakt, promijenite obje datoteke s podacima.
+
 ## 2. `css/varijable.css` — popis vrijednosti
 
 **Boje**

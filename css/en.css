@@ -1,0 +1,24 @@
+/*
+  EN.CSS
+  ======
+  Dopuna za englesku verziju (en.html). Učitava se NAKON style.css i mijenja
+  samo natpise koji su upisani u CSS-u te položaj legende u planu stolova.
+*/
+
+.rez-stolovi::after {
+  content: "BAR  •  ENTRANCE";
+}
+
+.kontakt::before {
+  content: "CONTACT";
+}
+
+.o-nama__tekst::before {
+  content: "Our story";
+}
+
+/* Legenda ide desno, da ne prekriva stol 7. */
+.rez-stolovi__legenda {
+  left: auto;
+  justify-content: flex-end;
+}
