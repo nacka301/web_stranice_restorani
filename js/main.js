@@ -584,7 +584,12 @@ function napraviKalendar(kalendar, odabrani, terminiPolje, terminiLista, stolovi
     const brojDana = new Date(prikazaniMjesec.getFullYear(), prikazaniMjesec.getMonth() + 1, 0).getDate();
     for (let dan = 1; dan <= brojDana; dan += 1) {
       const datum = new Date(prikazaniMjesec.getFullYear(), prikazaniMjesec.getMonth(), dan);
-      const datumTekst = datum.toISOString().slice(0, 10);
+      // Lokalni datum, ne toISOString(): on računa po UTC-u pa u Hrvatskoj vraća dan ranije.
+      const datumTekst = [
+        datum.getFullYear(),
+        String(datum.getMonth() + 1).padStart(2, "0"),
+        String(datum.getDate()).padStart(2, "0"),
+      ].join("-");
       const status = statusDana(datum, danas);
       const gumb = document.createElement("button");
       gumb.type = "button";
